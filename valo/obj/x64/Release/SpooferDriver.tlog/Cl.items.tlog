@@ -1,0 +1,13 @@
+C:\Users\PC\Desktop\spooferdriver\src\driver_entry.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\driver_entry.obj
+C:\Users\PC\Desktop\spooferdriver\src\globals.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\globals.obj
+C:\Users\PC\Desktop\spooferdriver\src\sig.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\sig.obj
+C:\Users\PC\Desktop\spooferdriver\src\seed.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\seed.obj
+C:\Users\PC\Desktop\spooferdriver\src\hooks.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\hooks.obj
+C:\Users\PC\Desktop\spooferdriver\src\disk_spoof.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\disk_spoof.obj
+C:\Users\PC\Desktop\spooferdriver\src\sig_nt.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\sig_nt.obj
+C:\Users\PC\Desktop\spooferdriver\src\smbios_spoof.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\smbios_spoof.obj
+C:\Users\PC\Desktop\spooferdriver\src\registry_spoof.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\registry_spoof.obj
+C:\Users\PC\Desktop\spooferdriver\src\tpm_spoof.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\tpm_spoof.obj
+C:\Users\PC\Desktop\spooferdriver\src\sig_ndis.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\sig_ndis.obj
+C:\Users\PC\Desktop\spooferdriver\src\inline_hook.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\inline_hook.obj
+C:\Users\PC\Desktop\spooferdriver\src\mac_spoof.cpp;C:\Users\PC\Desktop\spooferdriver\obj\x64\Release\mac_spoof.obj

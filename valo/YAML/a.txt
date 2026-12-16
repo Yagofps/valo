@@ -1,0 +1,39 @@
+mkdir -p .github\workflows
+Set-Content -Path .github\workflows\build.yml -Value @'
+name: Build SpooferDriver (.sys)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-driver:
+    runs-on: windows-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install WDK 10
+        run: |
+          $url = "https://go.microsoft.com/fwlink/?linkid=2150869"
+          $dest = "$env:TEMP\wdk.msi"
+          Invoke-WebRequest -Uri $url -OutFile $dest
+          Start-Process msiexec.exe -ArgumentList "/i `"$dest`" /quiet /norestart" -Wait
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Build driver
+        run: |
+          msbuild SpooferDriver.sln /p:Configuration=Release /p:Platform=x64 /m
+
+      - name: Upload .sys artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SpooferDriver-sys
+          path: |
+            **\SpooferDriver.sys
+            **\Release\x64\SpooferDriver.sys
+            **\bin\x64\Release\SpooferDriver.sys
+'@
